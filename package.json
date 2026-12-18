@@ -61,7 +61,7 @@
     "react-redux": "^9.1.2",
     "react-responsive": "^10.0.0",
     "react-roving-tabindex": "^3.2.0",
-    "react-use": "^17.5.1",
+    "react-use": "^17.6.1",
     "redux": "^5.0.1",
     "rooks": "^7.14.1",
     "socket.io": "^2.5.0",
@@ -74,7 +74,7 @@
     "chalk": "^5.3.0",
     "copy-file": "^11.0.0",
     "copy-files-from-to": "=3.11.0",
-    "copy-webpack-plugin": "^12.0.2",
+    "copy-webpack-plugin": "^14.0.0",
     "del": "^7.1.0",
     "eslint": "=8.57.0",
     "eslint-plugin-import": "^2.29.1",
@@ -84,7 +84,7 @@
     "jsonfile": "^6.1.0",
     "node-notifier": "^10.0.1",
     "note-down": "=1.0.2",
-    "webpack": "^5.93.0",
+    "webpack": "^5.107.2",
     "webpack-cli": "^5.1.4"
   }
 }
